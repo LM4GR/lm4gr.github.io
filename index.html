@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LM4GR 2027: Workshop on Language Models for Goal Recognition</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<main>
+  <div id="content">Loading…</div>
+  <h2>Organisers</h2>
+  <div id="organisers"></div>
+</main>
+<script src="assets/vendor/marked.min.js"></script>
+<script src="assets/site.js"></script>
+<script>
+  renderMarkdown("description.md", document.getElementById("content"));
+  renderOrganisers(document.getElementById("organisers")).catch(console.error);
+</script>
+</body></html>
