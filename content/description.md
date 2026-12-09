@@ -28,7 +28,7 @@ These topics are not exhaustive, and work on goal recognition adjacent areas, su
 
 ## Venue and attendance
 
-LM4GR 2027 is a one-day workshop held at [AAMAS 2027](https://aamas2027.org/) in Hanoi, Vietnam, on May 3 or 4, 2027 (date to be confirmed).
+LM4GR 2027 is a one-day workshop held at [AAMAS 2027](https://warwick.ac.uk/fac/sci/dcs/aamas2027/) in Hanoi, Vietnam, on May 3 or 4, 2027 (date to be confirmed).
 The workshop is fully in person, and there will be no remote presentations or streaming.
 Attending the workshop requires a separate workshop registration through AAMAS 2027.
 
